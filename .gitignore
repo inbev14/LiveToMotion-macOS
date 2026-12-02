@@ -1,0 +1,7 @@
+.DS_Store
+dist/
+.tools/
+*.app
+*.zip
+*.tmp
+__pycache__/
