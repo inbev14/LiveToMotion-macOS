@@ -101,4 +101,3 @@ LiveToMotion-macOS/
 * Бібліотеки Python: **[lxml](https://lxml.de)**, **[PyExifTool](https://github.com/sylikc/pyexiftool)**, **[six](https://github.com/benjaminp/six)**.
 
 Код оболонки, консольного інтерфейсу, генератора іконки та скриптів збірки поширюється за ліцензією **MIT** (див. `LICENSE`). Детальніше про ліцензії сторонніх компонентів — у файлі `THIRD_PARTY_NOTICES.md`.
-фвфівфів .. . 
